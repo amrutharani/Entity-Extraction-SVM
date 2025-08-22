@@ -1,0 +1,10 @@
+John B-PER
+is O
+from O
+London B-LOC
+. O
+
+ACME B-ORG
+fired O
+Mary B-PER
+. O

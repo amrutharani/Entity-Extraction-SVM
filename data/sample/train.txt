@@ -1,0 +1,11 @@
+John B-PER
+lives O
+in O
+London B-LOC
+
+ACME B-ORG
+Corp I-ORG
+hired O
+Mary B-PER
+.
+O
